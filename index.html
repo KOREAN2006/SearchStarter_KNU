@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Starter</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header>
+      <div id="topBox" class="flexRow">
+        <div id="colorBox" class="flexRow">
+          <select id="basicColor"></select>
+        </div>
+        <div>
+          <input type="text" placeholder="command" id="command" class="barStyle">
+          <button onclick="msgShow(doCommand())" class="colorBtn"></button>
+        </div>
+      </div>
+      <h1 id="titleText" class="noCopy">Search Starter</h1>
+    </header>
+    <input type="text" placeholder="Search Starter" autofocus id="search" class="barStyle">
+    <div id="siteBox" class="noCopy"></div>
+    <div id="multiOpenerBox" class="noCopy"></div>
+    <div id="commandText" onclick="msgHide()">Search Starter</div>
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
